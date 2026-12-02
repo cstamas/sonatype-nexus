@@ -58,7 +58,7 @@ projectStorage:
   - name: proxy-helm
   - name: proxy-pypi
   - name: proxy-maven2
-    size: 300Gi
+    size: 400Gi
   - name: proxy-npm
 
 # use for projects
@@ -147,6 +147,7 @@ projectStorage:
   - name: iot.hawkbit
   - name: iot.hono
   - name: iot.kura
+    size: 64Gi
   - name: iot.leshan
   - name: iot.paho
   - name: iot.smarthome
@@ -181,6 +182,9 @@ projectStorage:
   - name: rt.ecf
   - name: science.statet
   - name: technology.cbi
+    storageClass: ceph-rbd-xfs-retain
+    claimSuffix: xfs
+    size: 50Gi
   - name: technology.csi
   - name: technology.dash
   - name: technology.edc
